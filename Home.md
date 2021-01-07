@@ -4,3 +4,7 @@
 발사 1분전](https://www.youtube.com/watch?v=_qwLHlVjRyw&t=1s)
 
 머신러닝 세계로 함께여행을 ^ ^
+
+<a href="http://www.yes24.com/Product/Goods/89959711" target="_blank">핸즈온 머신러닝 2판</a><br/>
+[예제 코드](https://github.com/rickiepark/handson-ml2)<br/>
+[동영상 강의](http://bit.ly/homl2-youtube)<br/>
